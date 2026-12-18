@@ -1,0 +1,17 @@
+{
+  "name": "tst-accessibility-automated-axe",
+  "displayName": "Automated Accessibility Testing with axe-core and Keyboard Audits (Kiểm thử khả năng tiếp cận tự động với axe-core và bàn phím)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-accessibility-automated-axe",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Accessibility Testing with axe-core and Keyboard Audits | Kiểm thử khả năng tiếp cận tự động với axe-core và bàn phím - Phát hiện vi phạm WCAG 2.1 AA, thiếu nhãn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-accessibility-automated-axe (Kiểm thử khả năng tiếp cận tự động với axe-core và bàn phím) to my current task",
+    "Validate inputs and checklist for tst-accessibility-automated-axe"
+  ]
+}
